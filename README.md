@@ -1,6 +1,6 @@
 # Confidence-Aware Adaptive Prompt Engineering for RAG
 
-This implementation follows the user's Review 1 proposal and the relevant PEGAI Jackfruit Problem Statement 3 (Retrieval-Augmented Academic Regulations Assistant), adding evidence-sufficiency-aware prompt selection as the research contribution.
+This implementation follows the user's Review 1 proposal and the relevant PEGAI Jackfruit Problem Statement-3 (Retrieval-Augmented Academic Regulations Assistant), adding evidence-sufficiency-aware prompt selection as the research contribution.
 
 ## Implemented
 - LangChain PDF/TXT ingestion with source and page metadata
