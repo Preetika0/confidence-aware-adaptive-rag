@@ -28,7 +28,7 @@ This implementation follows the user's Review 1 proposal and the relevant PEGAI 
 ## Use
 Upload official university regulations/curriculum/exam policy PDFs, build an index, ask questions, and inspect citations and the evidence classification. Upload a JSONL file to run evaluation. The template contains three examples only; create and manually validate the required 50-question set.
 
-Each JSONL row must contain: `id`, `question`, `expected_answer`, `expected_level` (`enough`, `partial`, `insufficient`) and `relevant_sources` (exact filenames).
+- Each JSONL row must contain: `id`, `question`, `expected_answer`, `expected_level` (`enough`, `partial`, `insufficient`) and `relevant_sources` (exact filenames).
 
 ## Fair comparison
 Run Standard, Structured and Adaptive modes on the same corpus, model, chunking strategy, vector DB, retrieval k and 50 questions. Compare chunking methods and vector databases in separate controlled runs. Include answerable, partly answerable, unanswerable/out-of-scope and multi-part questions.
